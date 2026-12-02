@@ -9,7 +9,7 @@ All reels publish Wednesday 9:30 PM Saudi time.
 | R2 | Wed 11 Nov | فاتورة في ثواني | R2.mp3 | 22.1 s | Produced → reels/R2.mp4 |
 | R3 | Wed 18 Nov | الجرد بالعين ما يكفي | R3.mp3 | 20.2 s | Produced → reels/R3.mp4 |
 | R4 | Wed 25 Nov | العرض اللي خسّرني | R4.mp3 | 23.2 s | Produced → reels/R4.mp4 |
-| R5 | Wed 2 Dec | غلطة الخمسطعش بالمية | R5.mp3 | 25.8 s | Waiting for production |
+| R5 | Wed 2 Dec | غلطة الخمسطعش بالمية | R5.mp3 | 25.8 s | Produced → reels/R5.mp4 |
 | R6 | Wed 9 Dec | أربعة أسئلة قبل ما تختار برنامج | R6.mp3 | 25.3 s | Waiting for production |
 
 ## Scripts (exactly as recorded)
